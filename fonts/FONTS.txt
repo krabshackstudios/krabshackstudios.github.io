@@ -1,0 +1,3 @@
+Fonts used on this site are self-hosted Latin subsets, licensed under the SIL Open Font License 1.1 (https://openfontlicense.org):
+- Bungee, Copyright The Bungee Project Authors
+- Figtree, Copyright The Figtree Project Authors

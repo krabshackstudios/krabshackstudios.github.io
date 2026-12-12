@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krab Shack Studios | Small games with big hooks</title>
+  <meta name="description" content="Krab Shack Studios is a tiny indie studio making small, attention-grabbing games: roguelites, idle games, cozy mods and arcade racers.">
+  <meta name="theme-color" content="#0d0a24">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Krab Shack Studios">
+  <meta property="og:title" content="Krab Shack Studios | Small games with big hooks">
+  <meta property="og:description" content="A tiny indie studio making roguelites, idle games, cozy mods and arcade racers. Meet Reel Rogue, Colony Golf, a pixel-art street racer and Clockwork Critters.">
+  <meta property="og:url" content="https://krabshackstudios.github.io/">
+  <meta property="og:image" content="https://krabshackstudios.github.io/og-studios.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Krab Shack Studios logo: a pixel crab in a neon shack sign, next to screenshots of our games.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Krab Shack Studios | Small games with big hooks">
+  <meta name="twitter:description" content="A tiny indie studio making roguelites, idle games, cozy mods and arcade racers.">
+  <meta name="twitter:image" content="https://krabshackstudios.github.io/og-studios.jpg">
+  <link rel="canonical" href="https://krabshackstudios.github.io/">
+
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/bungee-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Mark that JS runs (reveal sections start hidden only under html.js).
+    // If main.js never loads or fails, drop the class after 3 s so nothing stays hidden.
+    (function () {
+      var h = document.documentElement;
+      h.classList.add("js");
+      setTimeout(function () { if (!window.__ksRevealReady) h.classList.remove("js"); }, 3000);
+    })();
+  </script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <div id="top" aria-hidden="true" style="position:absolute;top:0;left:0;width:1px;height:1px"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Krab Shack Studios, back to top">
+        <img src="img/logo-studios.svg" alt="Krab Shack Studios logo" width="1792" height="512">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="sr">Menu</span><span class="bars" aria-hidden="true"></span>
+      </button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#games">Games</a>
+        <a href="#apps">Apps &amp; Tools</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"><span class="sun"></span><span class="grid"></span></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="sign" aria-hidden="true"><span>Open late</span> · indie dev studio</p>
+          <h1 id="hero-title">Small games with <span class="neon">big hooks</span>.</h1>
+          <p class="lede">Krab Shack Studios is a tiny indie studio making small, attention-grabbing games: roguelites, idle games, cozy mods and arcade racers. Easy to pick up, hard to put down.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#games">Meet the games</a>
+            <a class="btn btn-ghost" href="https://reel-rogue-krab.surge.sh" target="_blank" rel="noopener">Play the Reel Rogue playtest <span class="sr">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="pills" aria-label="What we make">
+            <li>Roguelites</li><li>Idle</li><li>Cozy mods</li><li>Arcade racers</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <figure class="shot s-racer"><img src="img/sr-night.webp" alt="" width="1024" height="576" fetchpriority="high"></figure>
+          <figure class="shot s-golf"><img src="img/cg-preview.webp" alt="" width="1024" height="576"></figure>
+          <figure class="shot s-phone"><img src="img/rr-board.webp" alt="" width="360" height="640"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <img class="eyebrow-logo" src="img/logo-horizontal.svg" alt="Krab Shack Games" width="1792" height="512" loading="lazy">
+          <h2 id="games-title">Our games</h2>
+          <p class="section-lede">Four projects on the grill. Two you can try today, two still cooking.</p>
+        </header>
+
+        <!-- Reel Rogue -->
+        <article class="game reveal" id="reel-rogue" aria-labelledby="rr-title" style="--accent:#ffc83d">
+          <div class="game-info">
+            <p class="status live">Web playtest open</p>
+            <h3 id="rr-title">Reel Rogue</h3>
+            <p class="tagline">A slot-machine roguelite.</p>
+            <p>Spin the reels, pay each floor’s toll, and climb all 50 floors. Grow your symbol bag with relics and offers, and face bosses along the way. Between runs, an idle Gem Mill keeps earning while you’re away, and bonus rounds of blackjack shake things up.</p>
+            <p class="note"><strong>Pretend currency only.</strong> No real-money gambling, no prizes, nothing to cash out.</p>
+            <ul class="tags"><li>Roguelite</li><li>Idle earnings</li><li>Blackjack bonus rounds</li><li>Portrait, made for phones</li></ul>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://reel-rogue-krab.surge.sh" target="_blank" rel="noopener">Play the web playtest <span class="sr">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+              <span class="soon-note">Android and iOS releases planned. See the roadmap.</span>
+            </div>
+          </div>
+          <div class="gallery phones" data-gallery>
+            <div class="strip" tabindex="0" role="region" aria-label="Reel Rogue screenshots, scroll sideways">
+              <figure><img loading="lazy" src="img/rr-home.webp" width="360" height="640" alt="Reel Rogue title screen with a three-reel slot machine, a Play button and the line “Spin. Pay the toll. Climb 50 floors.”"><figcaption>Title screen</figcaption></figure>
+              <figure><img loading="lazy" src="img/rr-board.webp" width="360" height="640" alt="The 5-by-4 reel board mid-run with symbols like cherries, a lemon and a clover, plus Spin, Auto and Fast buttons."><figcaption>The reel board</figcaption></figure>
+              <figure><img loading="lazy" src="img/rr-blackjack.webp" width="360" height="640" alt="A blackjack bonus round on a green table with face-down cards and a Deal button."><figcaption>Blackjack bonus round</figcaption></figure>
+              <figure><img loading="lazy" src="img/rr-boss.webp" width="360" height="640" alt="Boss card for Count Umbra, Keeper of the Last Toll, listing his boss rules."><figcaption>Boss: Count Umbra</figcaption></figure>
+              <figure><img loading="lazy" src="img/rr-workshop.webp" width="360" height="640" alt="The Workshop screen showing machine frames you can equip, such as Area Frame and Brass Frame."><figcaption>Workshop cosmetics</figcaption></figure>
+              <figure><img loading="lazy" src="img/rr-gem-mill.webp" width="360" height="640" alt="The Gem Mill screen with a Collect Gems button and mill speed and storage upgrades."><figcaption>Idle Gem Mill</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- Colony Golf -->
+        <article class="game flip reveal" id="colony-golf" aria-labelledby="cg-title" style="--accent:#6ee07a">
+          <div class="game-info">
+            <p class="status live">Out now on the Steam Workshop</p>
+            <h3 id="cg-title">Colony Golf</h3>
+            <p class="tagline">A mod for RimWorld. Your colonists deserve a round of golf.</p>
+            <p>Place tees and holes, paint fairways, rough, greens, bunkers and water hazards, and watch your colonists play real shots: balls arc, bounce and drop. Golfers level up from 0 to 20, visiting pros pay green fees, and tournaments and seasonal majors fill the trophy shelf.</p>
+            <p class="note">Works with RimWorld 1.6 and 1.7. No other mods or DLC needed, and it’s safe to add to an existing save.</p>
+            <ul class="tags"><li>RimWorld mod</li><li>Cozy</li><li>Tournaments</li><li>Weather and wind</li></ul>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3851581486" target="_blank" rel="noopener">Get it on the Steam Workshop <span class="sr">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://github.com/krabshackgames/ColonyGolf" target="_blank" rel="noopener">Source on GitHub <span class="sr">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="fine">Unofficial fan mod. RimWorld is a trademark of Ludeon Studios.</p>
+          </div>
+          <div class="gallery wide">
+            <figure class="hero-shot"><img loading="lazy" src="img/cg-preview.webp" width="1024" height="576" alt="Colony Golf key art: a top-down golf hole with a striped fairway, a pond, a bunker, a flag, a golf cart, hedges and a trophy, under the title “Colony Golf: Build the course, chase the ace.”"></figure>
+            <div class="kit" role="img" aria-label="Course pieces from the mod: a golf bag rack, scoreboard, golf cart, hedge, trophy and windsock.">
+              <img loading="lazy" src="img/kit-bags.webp" alt="" width="128" height="117">
+              <img loading="lazy" src="img/kit-board.webp" alt="" width="255" height="128">
+              <img loading="lazy" src="img/kit-cart.webp" alt="" width="246" height="147">
+              <img loading="lazy" src="img/kit-hedge.webp" alt="" width="128" height="104">
+              <img loading="lazy" src="img/kit-trophy.webp" alt="" width="111" height="122">
+              <img loading="lazy" src="img/kit-windsock.webp" alt="" width="106" height="60">
+            </div>
+          </div>
+        </article>
+
+        <!-- Street racer -->
+        <article class="game reveal" id="street-racer" aria-labelledby="sr-title" style="--accent:#2de2e6">
+          <div class="game-info">
+            <p class="status dev">In development, demo coming soon</p>
+            <h3 id="sr-title">Untitled street racer</h3>
+            <p class="tagline">A top-down, pixel-art underground street racer. Title to be announced.</p>
+            <p>A top-down, pixel-art street racer set in a semi-open city you can drive around between races, with a full day-night clock. Take food deliveries and earn tips to pay the rent, then race circuits, sprints, a sunrise time attack, a drift challenge and a midnight run. Climb the rival ladder up to the boss, SABLE, wager pink slips, make story choices, and hunt down hidden neon tags and shortcuts.</p>
+            <ul class="tags"><li>Pixel art</li><li>Semi-open city</li><li>Day-night cycle</li><li>Deliveries and races</li><li>Rivals and pink slips</li><li>Planned for PC and mobile</li></ul>
+            <div class="cta-row"><span class="btn btn-disabled" aria-disabled="true">No public build yet</span></div>
+          </div>
+          <div class="gallery wide" data-gallery>
+            <div class="strip" tabindex="0" role="region" aria-label="Street racer screenshots, scroll sideways">
+              <figure><img loading="lazy" src="img/sr-delivery-night.webp" width="1280" height="720" alt="A night food delivery at 22:00. The EATS order panel shows a drop-off at 150 Linden St with a timer and a $39 tip, and a GPS route leads to a glowing marker ahead of the yellow car."><figcaption>Night delivery run</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-circuit-sunset.webp" width="1280" height="720" alt="A sunset lap of the downtown circuit. The yellow car drifts through a wide intersection, leaving long tire marks, with a pink Great Drift x2 callout."><figcaption>Downtown circuit, sunset</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-sprint-night.webp" width="1280" height="720" alt="A night sprint through a lit intersection. A blue car slides around the corner with tire smoke, and a Close Call callout pops up beside the yellow car."><figcaption>Night sprint</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-sunrise-time-attack.webp" width="1280" height="720" alt="A sunrise time attack along a wide downtown road lined with parked cars. The yellow car drifts past a ghost car, trailing tire smoke."><figcaption>Sunrise time attack</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-night.webp" width="1024" height="576" alt="Pixel-art night race through downtown streets, with a teal car drifting and tire marks on the asphalt."><figcaption>Downtown, night</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-sunset.webp" alt="A sunset race around the harbor with a car drifting, smoke trailing and a Nice Drift callout." width="1024" height="576"><figcaption>Harbor, sunset</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-garage.webp" width="1024" height="576" alt="The garage screen with a teal hatchback on a turntable and a wheel customization menu."><figcaption>The garage</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-lineup.webp" width="1024" height="576" alt="A starting-grid lineup of colorful pixel-art cars in two rows on a city street."><figcaption>On the starting grid</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-day.webp" width="1024" height="576" alt="A daytime race through a downtown block with tire marks and a rooftop pool."><figcaption>Downtown, daytime</figcaption></figure>
+              <figure><img loading="lazy" src="img/sr-rival.webp" width="1024" height="576" alt="A rival challenge screen showing your car versus a rival’s car, with a Put up pink slip button."><figcaption>Rival challenge</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- Clockwork Critters -->
+        <article class="game flip reveal" id="clockwork-critters" aria-labelledby="cc-title" style="--accent:#f0a24a">
+          <div class="game-info">
+            <p class="status soon">Coming soon</p>
+            <h3 id="cc-title">Clockwork Critters</h3>
+            <p class="tagline">A cozy merge-and-idle game for Roblox.</p>
+            <p>Collect wind-up critters on your own workshop plot and watch them tick away, earning gears even while you’re offline. Line up the right neighbors, merge three of a kind into the next tier, and unlock new families of brass, copper and candlelight companions.</p>
+            <p class="note">Designed to be cozy: nothing expires, nothing can be taken from you, and there are no loot boxes or gambling mechanics of any kind.</p>
+            <ul class="tags"><li>Roblox</li><li>Merge</li><li>Idle</li><li>Cozy</li></ul>
+            <div class="cta-row"><span class="btn btn-disabled" aria-disabled="true">Coming soon</span></div>
+            <p class="fine">Roblox is a trademark of Roblox Corporation. Not affiliated with Roblox.</p>
+          </div>
+          <div class="gallery wide">
+            <figure class="cc-art" role="img" aria-label="Placeholder art: a brass gear with a wind-up key and the words Clockwork Critters. Real screenshots will arrive later.">
+              <svg class="gear g1" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#gear"/></svg>
+              <svg class="gear g2" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#gear"/></svg>
+              <svg class="gear g3" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#gear"/></svg>
+              <div class="cc-card" aria-hidden="true">
+                <svg viewBox="0 0 120 100" class="critter"><use href="#critter"/></svg>
+                <span class="cc-name">Clockwork Critters</span>
+                <span class="cc-sub">Screenshots coming soon</span>
+              </div>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- APPS & TOOLS -->
+    <section class="section alt" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Coming later</p>
+          <h2 id="apps-title">Apps &amp; Tools</h2>
+          <p class="section-lede">More from Krab Shack Studios is on the way.</p>
+        </header>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section" id="roadmap" aria-labelledby="road-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">What’s cooking</p>
+          <h2 id="road-title">Roadmap</h2>
+          <p class="section-lede">Plans, not promises. Small team, so things move when they’re ready, and we’d rather polish than rush.</p>
+        </header>
+        <ol class="road">
+          <li class="reveal">
+            <div class="road-label now">Released</div>
+            <h3>Colony Golf v1.2</h3>
+            <p>Out now on the Steam Workshop and GitHub: bug fixes, new golf hedge art, putts that end in water now count as a water hazard, and a way for other mods to mark their own golf hazards.</p>
+          </li>
+          <li class="reveal">
+            <div class="road-label now">Now</div>
+            <h3>Clockwork Critters</h3>
+            <p>Getting the foundations ready for its Roblox debut.</p>
+          </li>
+          <li class="reveal">
+            <div class="road-label next">Next</div>
+            <h3>Street racer: polish, then demo</h3>
+            <p>District 1 plays start to finish, with the story, rivals and the boss. Next is a polish update with touch controls and skill challenges, then a public demo, then District 2, Neon Harbor.</p>
+          </li>
+          <li class="reveal">
+            <div class="road-label next">Next</div>
+            <h3>Clockwork Critters, first playable</h3>
+            <p>A first test version on Roblox, then a proper launch.</p>
+          </li>
+          <li class="reveal">
+            <div class="road-label later">Later</div>
+            <h3>Reel Rogue on Android and iOS</h3>
+            <p>Reel Rogue is built for phones. Android comes first, then iOS, after real-device and tester checks.</p>
+          </li>
+          <li class="reveal">
+            <div class="road-label later">Later</div>
+            <h3>More mods and more games</h3>
+            <p>More Colony Golf updates, and new small games when the current ones are in good shape.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section alt" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div class="about-copy reveal">
+          <p class="eyebrow">Behind the counter</p>
+          <h2 id="about-title">About the shack</h2>
+          <p>Krab Shack Studios is a tiny indie studio led by Krab. We make small games that grab you fast: a slot-machine roguelite, a golf mod for RimWorld, a pixel-art street racer and a cozy Roblox merge game.</p>
+          <p>We care about polish over speed, so we play-test, poke and tune each build before it goes out. Our games use pretend currency only: no real-money gambling, ever.</p>
+        </div>
+        <ul class="values reveal">
+          <li><b>Polish first</b><span>Smooth, readable and satisfying beats a long feature list.</span></li>
+          <li><b>Pretend money only</b><span>No real-money gambling in anything we make.</span></li>
+          <li><b>Small and sharp</b><span>Short sessions, clear hooks, and fun in the first minute.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap reveal">
+        <div class="contact-card">
+          <p class="eyebrow">Say hi</p>
+          <h2 id="contact-title">Contact</h2>
+          <p>Feedback, bug reports, press or just a friendly hello. We’d love to hear from you.</p>
+          <p class="mail"><a href="mailto:krabshack+games@mail.grokbot.com" id="mail">krabshack+games@mail.grokbot.com</a></p>
+          <button class="btn btn-ghost copy" type="button" data-copy="krabshack+games@mail.grokbot.com">Copy email address</button>
+          <p class="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>© <span id="year">2026</span> Krab Shack Studios. All rights reserved.</p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <!-- Shared SVG art -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="gear">
+        <path fill="currentColor" fill-rule="evenodd" d="M-6-48h12l3 9a30 30 0 0 1 7 3l9-4 8 8-4 9a30 30 0 0 1 3 7l9 3v12l-9 3a30 30 0 0 1-3 7l4 9-8 8-9-4a30 30 0 0 1-7 3l-3 9h-12l-3-9a30 30 0 0 1-7-3l-9 4-8-8 4-9a30 30 0 0 1-3-7l-9-3v-12l9-3a30 30 0 0 1 3-7l-4-9 8-8 9 4a30 30 0 0 1 7-3zM0-16a16 16 0 1 0 .1 0z"/>
+      </g>
+      <g id="critter">
+        <ellipse cx="60" cy="62" rx="30" ry="22" fill="#c8802f"/>
+        <ellipse cx="60" cy="62" rx="30" ry="22" fill="none" stroke="#ffd58a" stroke-width="3"/>
+        <circle cx="28" cy="46" r="13" fill="#c8802f" stroke="#ffd58a" stroke-width="3"/>
+        <circle cx="92" cy="46" r="13" fill="#c8802f" stroke="#ffd58a" stroke-width="3"/>
+        <circle cx="28" cy="46" r="6" fill="#ffd58a"/><circle cx="92" cy="46" r="6" fill="#ffd58a"/>
+        <circle cx="50" cy="58" r="5" fill="#1a1026"/><circle cx="70" cy="58" r="5" fill="#1a1026"/>
+        <circle cx="51.5" cy="56.5" r="1.6" fill="#fff"/><circle cx="71.5" cy="56.5" r="1.6" fill="#fff"/>
+        <path d="M54 70q6 5 12 0" stroke="#1a1026" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <rect x="56" y="30" width="8" height="12" rx="2" fill="#ffd58a"/>
+        <circle cx="60" cy="24" r="9" fill="none" stroke="#ffd58a" stroke-width="4"/>
+        <path d="M40 84l-4 10M52 86l-2 10M68 86l2 10M80 84l4 10" stroke="#ffd58a" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </defs>
+  </svg>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
