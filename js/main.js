@@ -79,8 +79,9 @@
     var prev = d.createElement("button"), next = d.createElement("button");
     prev.type = next.type = "button";
     prev.className = "gal-btn prev"; next.className = "gal-btn next";
-    prev.setAttribute("aria-label", "Previous screenshot"); next.setAttribute("aria-label", "Next screenshot");
-    prev.textContent = "\u2039"; next.textContent = "\u203A";
+    // Visible arrow is decorative; the accessible name comes from visually hidden text.
+    prev.innerHTML = '<span aria-hidden="true">\u2039</span><span class="sr">Previous screenshot</span>';
+    next.innerHTML = '<span aria-hidden="true">\u203A</span><span class="sr">Next screenshot</span>';
     g.appendChild(prev); g.appendChild(next);
     var step = function (dir) {
       var f = strip.querySelector("figure");
