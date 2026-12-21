@@ -233,3 +233,13 @@ h2{font-size:clamp(2rem,4.6vw,3.3rem)}
 }
 .eyebrow-logo{display:block;height:64px;width:auto;margin:0 0 .9rem}
 @media (max-width:620px){.eyebrow-logo{height:50px}}
+
+/* Colony Golf v1.3 showcase pair */
+.cg-showcases{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.9rem,2vw,1.4rem);margin-top:.2rem}
+.cg-showcases figure{margin:0}
+.cg-showcases a{display:block;border-radius:14px;transition:transform .25s}
+.cg-showcases a:hover{transform:translateY(-3px)}
+.cg-showcases a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.cg-showcases img{display:block;width:100%;height:auto;border-radius:14px;border:2px solid rgba(255,255,255,.14);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.cg-showcases figcaption{margin-top:.55rem;font-size:.9rem;font-weight:700;color:var(--muted);text-align:center}
+@media (max-width:620px){.cg-showcases{grid-template-columns:1fr}}
