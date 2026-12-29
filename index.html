@@ -2,6 +2,8 @@
 <html lang="en-US">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-gb4X9fSJP4Kca8mjyuicMs9Fx0W3xYm2Gh9t08At+8I='; style-src 'self' 'sha256-8D421RgxfWs5yQUVVi+8UzRcB/5d0vYs7KIYtMKlP/o='; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Krab Shack Studios | Small games with big hooks</title>
   <meta name="description" content="Krab Shack Studios is a tiny indie studio making small, attention-grabbing games: roguelites, idle games, cozy mods and arcade racers.">
@@ -28,7 +30,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/bungee-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261229">
   <script>
     // Mark that JS runs (reveal sections start hidden only under html.js).
     // If main.js never loads or fails, drop the class after 3 s so nothing stays hidden.
@@ -41,7 +43,7 @@
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-  <div id="top" aria-hidden="true" style="position:absolute;top:0;left:0;width:1px;height:1px"></div>
+  <div id="top" aria-hidden="true"></div>
   <a class="skip" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
@@ -80,8 +82,8 @@
           </ul>
         </div>
         <div class="hero-art" aria-hidden="true">
-          <figure class="shot s-racer"><img src="img/psc-title.webp" alt="" width="1280" height="720" fetchpriority="high"></figure>
-          <figure class="shot s-golf"><img src="img/cg-preview.webp" alt="" width="1024" height="576"></figure>
+          <figure class="shot s-racer"><img src="img/psc-title.webp?v=20261229" alt="" width="1280" height="720" fetchpriority="high"></figure>
+          <figure class="shot s-golf"><img src="img/cg-preview.webp?v=20261229" alt="" width="1024" height="576"></figure>
           <figure class="shot s-phone"><img src="img/rr-board.webp" alt="" width="360" height="640"></figure>
         </div>
       </div>
@@ -97,7 +99,7 @@
         </header>
 
         <!-- Reel Rogue -->
-        <article class="game reveal" id="reel-rogue" aria-labelledby="rr-title" style="--accent:#ffc83d">
+        <article class="game reveal" id="reel-rogue" aria-labelledby="rr-title">
           <div class="game-info">
             <p class="status live">Web playtest open</p>
             <h3 id="rr-title">Reel Rogue</h3>
@@ -112,7 +114,7 @@
           </div>
           <div class="gallery phones" data-gallery>
             <div class="strip" tabindex="0" role="region" aria-label="Reel Rogue screenshots, scroll sideways">
-              <figure><img loading="lazy" src="img/rr-home.webp" width="360" height="640" alt="Reel Rogue title screen with a three-reel slot machine, a Play button and the line “Spin. Pay the toll. Climb 50 floors.”"><figcaption>Title screen</figcaption></figure>
+              <figure><img loading="lazy" src="img/rr-home.webp?v=20261229" width="360" height="640" alt="Reel Rogue title screen with a three-reel slot machine, a Play button and the line “Spin. Pay the toll. Climb 50 floors.”"><figcaption>Title screen</figcaption></figure>
               <figure><img loading="lazy" src="img/rr-board.webp" width="360" height="640" alt="The 5-by-4 reel board mid-run with symbols like cherries, a lemon and a clover, plus Spin, Auto and Fast buttons."><figcaption>The reel board</figcaption></figure>
               <figure><img loading="lazy" src="img/rr-blackjack.webp" width="360" height="640" alt="A blackjack bonus round on a green table with face-down cards and a Deal button."><figcaption>Blackjack bonus round</figcaption></figure>
               <figure><img loading="lazy" src="img/rr-boss.webp" width="360" height="640" alt="Boss card for Count Umbra, Keeper of the Last Toll, listing his boss rules."><figcaption>Boss: Count Umbra</figcaption></figure>
@@ -123,7 +125,7 @@
         </article>
 
         <!-- Colony Golf -->
-        <article class="game flip reveal" id="colony-golf" aria-labelledby="cg-title" style="--accent:#6ee07a">
+        <article class="game flip reveal" id="colony-golf" aria-labelledby="cg-title">
           <div class="game-info">
             <p class="status live">Out now on the Steam Workshop</p>
             <h3 id="cg-title">Colony Golf</h3>
@@ -138,40 +140,40 @@
             <p class="fine">Unofficial fan mod. RimWorld is a trademark of Ludeon Studios.</p>
           </div>
           <div class="gallery wide">
-            <figure class="hero-shot"><img loading="lazy" src="img/cg-preview.webp" width="1024" height="576" alt="Colony Golf key art: a top-down golf hole with a striped fairway, a pond, a bunker, a flag, painted hedges, a driving-range safety net, a golf cart and a trophy, under the title “Colony Golf: Build the course, chase the ace.”"></figure>
+            <figure class="hero-shot"><img loading="lazy" src="img/cg-preview.webp?v=20261229" width="1024" height="576" alt="Colony Golf key art: a top-down golf hole with a striped fairway, a pond, a bunker, a flag, painted hedges, a driving-range safety net, a golf cart and a trophy, under the title “Colony Golf: Build the course, chase the ace.”"></figure>
             <div class="kit" role="img" aria-label="Course pieces from the mod: a golf bag rack, scoreboard, golf cart, hedge, trophy and windsock.">
               <img loading="lazy" src="img/kit-bags.webp" alt="" width="128" height="117">
               <img loading="lazy" src="img/kit-board.webp" alt="" width="255" height="128">
               <img loading="lazy" src="img/kit-cart.webp" alt="" width="246" height="147">
-              <img loading="lazy" src="img/kit-hedge.webp" alt="" width="64" height="50">
+              <img loading="lazy" src="img/kit-hedge.webp?v=20261229" alt="" width="64" height="50">
               <img loading="lazy" src="img/kit-trophy.webp" alt="" width="111" height="122">
               <img loading="lazy" src="img/kit-windsock.webp" alt="" width="106" height="60">
             </div>
           </div>
           <div class="cg-showcases" data-lightbox-group>
-            <figure><a class="lb-link" href="img/cg-course-gear-v13-full.webp" data-lightbox><img loading="lazy" src="img/cg-course-gear-v13.webp" width="1024" height="576" alt="Course and Clubhouse Gear showcase: the golf tee, hole and flag, golf cart, windsock, championship trophy, golf club set, golf tree and painted hedge, net posts with safety net, and the scoreboard and bag rack in wood, steel and marble, above the six course terrains."></a><figcaption>Course &amp; Clubhouse Gear</figcaption></figure>
-            <figure><a class="lb-link" href="img/cg-whats-new-v13-full.webp" data-lightbox><img loading="lazy" src="img/cg-whats-new-v13.webp" width="1024" height="576" alt="What’s New in v1.3 spotlight: driving-range safety nets catching a stray drive, a practice-only putting green with three flags, the scoreboard and bag rack built from wood, steel and marble, and balls leaving a covered tee box and bouncing off a roofed wall."></a><figcaption>What’s New in v1.3</figcaption></figure>
+            <figure><a class="lb-link" href="img/cg-course-gear-v13-full.webp?v=20261229" data-lightbox><img loading="lazy" src="img/cg-course-gear-v13.webp?v=20261229" width="1024" height="576" alt="Course and Clubhouse Gear showcase: the golf tee, hole and flag, golf cart, windsock, championship trophy, golf club set, golf tree and painted hedge, net posts with safety net, and the scoreboard and bag rack in wood, steel and marble, above the six course terrains."></a><figcaption>Course &amp; Clubhouse Gear</figcaption></figure>
+            <figure><a class="lb-link" href="img/cg-whats-new-v13-full.webp?v=20261229" data-lightbox><img loading="lazy" src="img/cg-whats-new-v13.webp?v=20261229" width="1024" height="576" alt="What’s New in v1.3 spotlight: driving-range safety nets catching a stray drive, a practice-only putting green with three flags, the scoreboard and bag rack built from wood, steel and marble, and balls leaving a covered tee box and bouncing off a roofed wall."></a><figcaption>What’s New in v1.3</figcaption></figure>
           </div>
         </article>
 
         <!-- Pink Slip City -->
-        <article class="game reveal" id="pink-slip-city" aria-labelledby="sr-title" style="--accent:#ff3fa4">
+        <article class="game reveal" id="pink-slip-city" aria-labelledby="sr-title">
           <div class="game-info">
             <p class="status dev">District 1 demo in final polish</p>
             <h3 id="sr-title">Pink Slip City</h3>
             <p class="tagline">Drift. Bet your ride. Rule the night.</p>
             <p>An open-world, neon-noir top-down street racing game built in Godot 4. Cruise a living Downtown district with a full day-night cycle, knockable street lamps, flattenable bushes, hidden shortcuts, rooftop ramps, and the Fish Market boardwalk. Play through four story chapters, customize your ride in the garage (paint, performance, body kits, and custom horns), and put your car on the line in rival pink-slip showdowns—with District 2: Neon Harbor teased for the full game.</p>
             <ul class="tags"><li>Open-world city</li><li>Pixel art</li><li>4 story chapters</li><li>Pink-slip showdowns</li><li>Custom garage &amp; horns</li><li>PC &amp; mobile</li></ul>
-            <div class="cta-row"><span class="btn btn-disabled" aria-disabled="true">Playable District 1 demo coming soon</span></div>
+            <div class="cta-row"><span class="btn btn-disabled">Playable District 1 demo coming soon</span></div>
           </div>
           <div class="gallery wide" data-gallery>
             <div class="strip" tabindex="0" role="region" aria-label="Pink Slip City screenshots, scroll sideways">
-              <figure><img loading="lazy" src="img/psc-title.webp" width="1280" height="720" alt="Pink Slip City main menu featuring a hot neon pink and electric cyan marquee over live Downtown night traffic."><figcaption>Pink Slip City title screen</figcaption></figure>
-              <figure><img loading="lazy" src="img/psc-downtown-night.webp" width="1280" height="720" alt="Cruising Downtown at night past glowing Wash, Rooms, Tattoo and Arcade neon storefronts with turn-by-turn GPS and minimap."><figcaption>Downtown strip, night</figcaption></figure>
-              <figure><img loading="lazy" src="img/psc-fish-market.webp" width="1280" height="720" alt="Driving along the cobblestone Fish Market boardwalk at night with glowing market stalls, a moored boat, and the Fish Market area banner at the top."><figcaption>Fish Market &amp; Boardwalk</figcaption></figure>
-              <figure><img loading="lazy" src="img/psc-rival.webp" width="1280" height="720" alt="Rival challenge screen for ROXY featuring her pixel-art portrait, neon pink tuner on a turntable, and Warm-up Sprint or Pink Slip 2-Lap race options."><figcaption>Rival pink-slip showdown</figcaption></figure>
-              <figure><img loading="lazy" src="img/psc-garage.webp" width="1280" height="720" alt="The Pink Slip City garage screen showing a yellow hatchback on a rotating neon turntable with Paint, Wheels, Body, Lighting and Performance tabs."><figcaption>Custom garage</figcaption></figure>
-              <figure><img loading="lazy" src="img/psc-sunset.webp" width="1280" height="720" alt="Golden-hour sunset cruise along Downtown storefronts with warm lighting, shadows, and interactive street lamps."><figcaption>Downtown, sunset</figcaption></figure>
+              <figure><img loading="lazy" src="img/psc-title.webp?v=20261229" width="1280" height="720" alt="Pink Slip City main menu featuring a hot neon pink and electric cyan marquee over live Downtown night traffic."><figcaption>Pink Slip City title screen</figcaption></figure>
+              <figure><img loading="lazy" src="img/psc-downtown-night.webp?v=20261229" width="1280" height="720" alt="Cruising Downtown at night past glowing Wash, Rooms, Tattoo and Arcade neon storefronts with turn-by-turn GPS and minimap."><figcaption>Downtown strip, night</figcaption></figure>
+              <figure><img loading="lazy" src="img/psc-fish-market.webp?v=20261229" width="1280" height="720" alt="Driving along the cobblestone Fish Market boardwalk at night with glowing market stalls, a moored boat, and the Fish Market area banner at the top."><figcaption>Fish Market &amp; Boardwalk</figcaption></figure>
+              <figure><img loading="lazy" src="img/psc-rival.webp?v=20261229" width="1280" height="720" alt="Rival challenge screen for ROXY featuring her pixel-art portrait, neon pink tuner on a turntable, and Warm-up Sprint or Pink Slip 2-Lap race options."><figcaption>Rival pink-slip showdown</figcaption></figure>
+              <figure><img loading="lazy" src="img/psc-garage.webp?v=20261229" width="1280" height="720" alt="The Pink Slip City garage screen showing a yellow hatchback on a rotating neon turntable with Paint, Wheels, Body, Lighting and Performance tabs."><figcaption>Custom garage</figcaption></figure>
+              <figure><img loading="lazy" src="img/psc-sunset.webp?v=20261229" width="1280" height="720" alt="Golden-hour sunset cruise along Downtown storefronts with warm lighting, shadows, and interactive street lamps."><figcaption>Downtown, sunset</figcaption></figure>
             </div>
           </div>
         </article>
@@ -262,7 +264,7 @@
   </footer>
 
   <!-- Shared SVG art -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <svg class="shared-art" width="0" height="0" aria-hidden="true" focusable="false">
     <defs>
       <g id="gear">
         <path fill="currentColor" fill-rule="evenodd" d="M-6-48h12l3 9a30 30 0 0 1 7 3l9-4 8 8-4 9a30 30 0 0 1 3 7l9 3v12l-9 3a30 30 0 0 1-3 7l4 9-8 8-9-4a30 30 0 0 1-7 3l-3 9h-12l-3-9a30 30 0 0 1-7-3l-9 4-8-8 4-9a30 30 0 0 1-3-7l-9-3v-12l9-3a30 30 0 0 1 3-7l-4-9 8-8 9 4a30 30 0 0 1 7-3zM0-16a16 16 0 1 0 .1 0z"/>
@@ -270,6 +272,6 @@
     </defs>
   </svg>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=20261229" defer></script>
 </body>
 </html>

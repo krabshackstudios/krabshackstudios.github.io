@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://krabshackstudios.github.io/sitemap.xml

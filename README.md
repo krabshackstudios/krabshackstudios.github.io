@@ -13,3 +13,6 @@ Plain static site: HTML, CSS, a little JS. No build step, no dependencies, no pa
 
 ## Rules this site follows
 Studio name is "Krab Shack Studios" (the umbrella brand); "Krab Shack Games" is the games label under it. Founder is just "Krab". No real name, last name, location, or personal social handles. No stats we can't verify. Only link public pages (no private drafts).
+
+## Security policy
+Each HTML page has a Content Security Policy in a meta tag. If you edit an inline script or style block in any page, update its SHA-256 hash in that page's policy. Keep other styles in the stylesheet rather than inline style attributes.
