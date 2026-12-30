@@ -30,7 +30,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/bungee-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261229">
+  <link rel="stylesheet" href="css/style.css?v=20261229b">
   <script>
     // Mark that JS runs (reveal sections start hidden only under html.js).
     // If main.js never loads or fails, drop the class after 3 s so nothing stays hidden.
@@ -127,10 +127,21 @@
         <!-- Colony Golf -->
         <article class="game flip reveal" id="colony-golf" aria-labelledby="cg-title">
           <div class="game-info">
-            <p class="status live">Out now on the Steam Workshop</p>
+            <p class="status live">v1.4 out now on the Steam Workshop</p>
             <h3 id="cg-title">Colony Golf</h3>
             <p class="tagline">A mod for RimWorld. Your colonists deserve a round of golf.</p>
             <p>Place tees and holes, paint fairways, rough, greens, bunkers and water hazards, and watch your colonists play real shots: balls arc, bounce and drop. Golfers level up from 0 to 20, visiting pros pay green fees, and tournaments and seasonal majors fill the trophy shelf.</p>
+            <div class="cg-update">
+              <h4 id="cg-update-title">What’s new in 1.4</h4>
+              <ul>
+                <li><strong>Tee times and groups:</strong> golfers play in groups, take turns, and travel together.</li>
+                <li><strong>Shared carts:</strong> two golfers in the same group can share a golf cart.</li>
+                <li><strong>Fore!</strong> A stray ball can give a bystander a minor bruise. You can turn this off in Mod Settings.</li>
+                <li><strong>Golf club self-defense:</strong> colonists wearing a golf club set can swing a club in melee, shown in hand.</li>
+              </ul>
+              <p>New Mod Settings: “Max group size”, “Tee time spacing”, and “Stray golf balls can hit bystanders”.</p>
+              <p>Saves from v1.3 still work. <a class="cg-release" href="https://github.com/krabshackgames/ColonyGolf/releases/tag/v1.4" target="_blank" rel="noopener">Read the v1.4 release notes on GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+            </div>
             <p class="note">Works with RimWorld 1.6 and 1.7. No other mods or DLC needed, and it’s safe to add to an existing save.</p>
             <ul class="tags"><li>RimWorld mod</li><li>Cozy</li><li>Tournaments</li><li>Weather and wind</li></ul>
             <div class="cta-row">
@@ -152,7 +163,7 @@
           </div>
           <div class="cg-showcases" data-lightbox-group>
             <figure><a class="lb-link" href="img/cg-course-gear-v13-full.webp?v=20261229" data-lightbox><img loading="lazy" src="img/cg-course-gear-v13.webp?v=20261229" width="1024" height="576" alt="Course and Clubhouse Gear showcase: the golf tee, hole and flag, golf cart, windsock, championship trophy, golf club set, golf tree and painted hedge, net posts with safety net, and the scoreboard and bag rack in wood, steel and marble, above the six course terrains."></a><figcaption>Course &amp; Clubhouse Gear</figcaption></figure>
-            <figure><a class="lb-link" href="img/cg-whats-new-v13-full.webp?v=20261229" data-lightbox><img loading="lazy" src="img/cg-whats-new-v13.webp?v=20261229" width="1024" height="576" alt="What’s New in v1.3 spotlight: driving-range safety nets catching a stray drive, a practice-only putting green with three flags, the scoreboard and bag rack built from wood, steel and marble, and balls leaving a covered tee box and bouncing off a roofed wall."></a><figcaption>What’s New in v1.3</figcaption></figure>
+            <figure><a class="lb-link" href="img/cg-whats-new-v13-full.webp?v=20261229" data-lightbox><img loading="lazy" src="img/cg-whats-new-v13.webp?v=20261229" width="1024" height="576" alt="What’s New in v1.3 spotlight: driving-range safety nets catching a stray drive, a practice-only putting green with three flags, the scoreboard and bag rack built from wood, steel and marble, and balls leaving a covered tee box and bouncing off a roofed wall."></a><figcaption>Previous update (v1.3)</figcaption></figure>
           </div>
         </article>
 
@@ -202,8 +213,8 @@
         <ol class="road">
           <li class="reveal">
             <div class="road-label now">Released</div>
-            <h3>Colony Golf v1.3</h3>
-            <p>Out now on the Steam Workshop and GitHub: build scoreboards and bag racks from wood, metal or stone, set holes to Practice only for putting greens, stop balls from flying through roofs, and stretch driving-range safety nets between Golf Net Posts.</p>
+            <h3>Colony Golf v1.4</h3>
+            <p>Released December 29, 2026 on the Steam Workshop and GitHub, with tee times and golfer groups, shared golf carts, toggleable stray ball hits, golf club self-defense, and new Mod Settings. Saves from v1.3 still work.</p>
           </li>
           <li class="reveal">
             <div class="road-label next">Next</div>
